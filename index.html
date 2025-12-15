@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="tit-img.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
+</head>
+<body>
+    <!-- header Session -->
+    <div class="header" id="home">
+        <nav>
+            <ul>
+                <li><a href="#home"> <img src="house.png" height="30" width="30"> Home</a></li>
+                <li><a href="#about"><img src="personal-information.png" height="30" width="30"> About</a></li>
+                <li><a href="#my_project"><img src="risk-mitigation.png" height="30" width="30"> Project</a></li>
+                <li><a href="#contact"><img src="contacts.png" height="30" width="30"> Contact</a></li>
+            </ul>
+        </nav>
+        <div class="content">
+            <h1>Hi, My name is Aruna</h1>
+            <br>
+            <h1><span>I am a </span></h1>
+        </div>
+    </div>
+    <div class="main1">
+        <!-- About Session -->
+        <section id="about">
+            <h2><img src="personal-information.png" height="30" width="30"> About Me</h2>
+            <h2 class = "dis">Fullstack Developer | Learner | Web Developer</h2><br>
+            <img src="icon1.avif" alt="pic" height="200" class="img1" width="200">
+            
+            <p id="parag">
+                Hi, <b>I’m Aruna</b> — a passionate Front-End Developer with a strong foundation 
+                in Computer Science Engineering and hands-on experience 
+                crafting intuitive, user-centered digital experiences.
+                I specialize in building responsive, efficient, 
+                and visually engaging interfaces using <b> HTML, CSS, JavaScript, 
+                Angular, and modern UI/UX principles.</b><br><br>
+    
+                Over the years, I have contributed to multiple enterprise-level 
+                applications, including large-scale migration projects 
+                and process-intensive platforms. At Tata Consultancy Services, 
+                I played a key role in transforming legacy applications 
+                into modern, scalable solutions using Angular and Spring Boot, 
+                while ensuring smooth collaboration through Git and 
+                Agile methodologies.<br><br>
+                
+                I take pride in translating complex requirements into clean,
+                user-friendly interfaces, continuously improving usability through
+                 UX testing, and crafting designs that enhance user engagement.
+                  With a quick learning mindset and strong analytical skills, 
+                  I thrive in dynamic environments where innovation and problem-solving are key.<br><br>
+                
+                I’m driven by curiosity, creativity, and a commitment to building digital experiences
+                 that feel effortless and intuitive.
+                Excited to continue expanding my skill set and 
+                contributing to impactful projects that make a difference.
+            </p>
+        </section>
+        <br><br><br>
+        <!-- Project Session-->
+        <h2><img src="risk-mitigation.png" height="40" width="40"> Projects</h2><br>
+        <main id="my_project">
+            <!-- project details added using <div> tag  -->
+      <div id="p1">
+          <p><b>Invoice matching App</b> Using (<i class="fa-brands fa-html5"></i>),(<i class="fa-brands fa-css3"></i>), (<i class="fa-brands fa-js"></i>) 
+            and it's a migration of old java frame work.
+            </p>
+          <a href="#">View_Project</a>
+      </div>
+      <div id="p2">
+          <p><b>Bebof_group</b> Using Angular (<i class="fa-brands fa-angular"></i>) and it's a migration of old java frame work.</p>
+          <a href="#">View_Project</a>
+      </div>
+      <div id="p3">
+          <p><b>My Portfolio</b> Using (<i class="fa-brands fa-html5"></i>),(<i class="fa-brands fa-css3"></i>), to showcase my skils and experience</p>
+          <a href="#">View_Project</a>
+      </div>
+        </main><br><br><br>
+        <!-- Contact Session -->
+        <section id="contact">
+            <h1><img src="contacts.png" height="35" width="40"> Contact Me</h1>
+            <br>
+            <div class="contact-box">
+                <div class="contact1">
+                    <h2>Send your messages</h2>
+                    <form class="input">
+                        <div class="input-row">
+                            <div class="input-group">
+                                <label><span>*</span>Name:</label>
+                            <input type="text" 
+                            placeholder=" Enter your name" 
+                            pattern="[a-z]{4,15}" 
+                            title="Enter your firstname" required>
+                            </div>
+                            <div class="input-group">
+                                <label><span>*</span>contact:</label>
+                                <input type="tel"
+                                placeholder=" 78567XXXXX"
+                                pattern="\d{10}"
+                                minlength="10"
+                                maxlength="10"
+                                title="10 digits, no separators"
+                                required>
+                            </div>
+                        </div>
+                        <div class="input-row">
+                            <div class="input-group">
+                                <label><span>*</span>Email:</label>
+                            <input type="email" 
+                            placeholder=" ex: sample@gmail.com" 
+                            pattern="^[\w]{1,}[\w.+-]{0,}@[\w-]{2,}([.][a-zA-Z]{2,}|[.][\w-]{2,}[.][a-zA-Z]{2,})$" 
+                            title="Enter valid email" required>
+                            </div>
+                            <div class="input-group">
+                                <label><span>*</span>Subject:</label>
+                            <input type="text" 
+                            placeholder=" Enter subject" 
+                            pattern="[a-z]{4,20}" 
+                            title="Enter related subject"  required>
+                            </div>
+                        </div>                        
+                            <div class="input-group">
+                                <label>Message:</label>
+                            <textarea rows="5"
+                             placeholder=" Type your Message here"></textarea>
+                            </div>
+                            <button type="submit">SEND</button>
+                            <button type="reset">RESET</button>
+                        
+                    </form>
+                </div>
+                <div class="contact2">
+                    <h2>feel free to get in touch</h2>
+                    <br>
+                    <div>
+                        <table>
+                            <tr>
+                                <td>Name</td>
+                                <td>Aruna</td>
+                            </tr>
+                            <tr>
+                                <td>Mobile No</td>
+                                <td>7845881046</td>
+                            </tr>
+                            <tr>
+                                <td>Email</td>
+                                <td>arunamanobalan@gmail.com</td>
+                            </tr>
+                            <tr>
+                                <td>Address</td>
+                                <td>2/31 Perumalpatti, Anayur(via),Boothakudi(po), Madurai-625017</td>
+                            </tr>                           
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <hr>
+        <!-- Footer Session -->
+        <footer>
+            <p>@Aruna | 2021 passedout</p>
+        </footer>
+    </div>
+ 
+   
+
+</body>
+</html>
